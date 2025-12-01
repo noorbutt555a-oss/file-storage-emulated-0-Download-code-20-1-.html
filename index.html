@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Language Learning Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>English Language Learning Hub</h1>
+            <p class="tagline">Master English Grammar, Vocabulary, and Expression</p>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="#idioms" class="nav-link active">Idioms</a></li>
+                <li><a href="#synonyms" class="nav-link">Syn/Ant/Hom</a></li>
+                <li><a href="#sentences" class="nav-link">Sentences</a></li>
+                <li><a href="#word-formation" class="nav-link">Word Formation</a></li>
+                <li><a href="#context" class="nav-link">Context</a></li>
+                <li><a href="#agreement" class="nav-link">Agreement</a></li>
+                <li><a href="#tenses" class="nav-link">Verb Tenses</a></li>
+                <li><a href="#interpretation" class="nav-link">Interpretation</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="score-board">
+            <div class="score-item">
+                <span class="score-label">Current Score:</span>
+                <span class="score-value" id="currentScore">0</span>
+            </div>
+            <div class="score-item">
+                <span class="score-label">Total Questions:</span>
+                <span class="score-value" id="totalQuestions">0</span>
+            </div>
+        </div>
+
+        <!-- Idiomatic Expressions Section -->
+        <section id="idioms" class="topic-section active">
+            <h2>Idiomatic Expressions</h2>
+            <div class="intro-box">
+                <p>Idioms are phrases whose meaning cannot be understood from the individual words. They add color and expressiveness to language.</p>
+            </div>
+
+            <div class="examples-box">
+                <h3>Examples:</h3>
+                <ul>
+                    <li><strong>"Break the ice"</strong> - To initiate conversation in a social setting</li>
+                    <li><strong>"Piece of cake"</strong> - Something very easy to do</li>
+                    <li><strong>"Hit the nail on the head"</strong> - To describe exactly what is causing a situation</li>
+                    <li><strong>"Cost an arm and a leg"</strong> - Very expensive</li>
+                </ul>
+            </div>
+
+            <div class="exercise-box">
+                <h3>Practice Exercise</h3>
+                <div class="question" data-topic="idioms">
+                    <p class="question-text">What does "spill the beans" mean?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">To make a mess</button>
+                        <button class="option-btn" data-answer="true">To reveal a secret</button>
+                        <button class="option-btn" data-answer="false">To cook something</button>
+                        <button class="option-btn" data-answer="false">To waste food</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="idioms">
+                    <p class="question-text">Choose the correct idiom: "After studying all night, the exam was a ______."</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">hard nut to crack</button>
+                        <button class="option-btn" data-answer="true">piece of cake</button>
+                        <button class="option-btn" data-answer="false">storm in a teacup</button>
+                        <button class="option-btn" data-answer="false">wild goose chase</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="idioms">
+                    <p class="question-text">What does "under the weather" mean?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">Outside in the rain</button>
+                        <button class="option-btn" data-answer="true">Feeling ill or sick</button>
+                        <button class="option-btn" data-answer="false">Feeling happy</button>
+                        <button class="option-btn" data-answer="false">Being confused</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Synonyms, Antonyms, Homonyms Section -->
+        <section id="synonyms" class="topic-section">
+            <h2>Synonyms, Antonyms & Homonyms</h2>
+            <div class="intro-box">
+                <p><strong>Synonyms:</strong> Words with similar meanings (happy/joyful)</p>
+                <p><strong>Antonyms:</strong> Words with opposite meanings (hot/cold)</p>
+                <p><strong>Homonyms:</strong> Words that sound alike but have different meanings (bear/bare)</p>
+            </div>
+
+            <div class="examples-box">
+                <h3>Examples:</h3>
+                <ul>
+                    <li><strong>Synonyms:</strong> big/large, smart/intelligent, begin/start</li>
+                    <li><strong>Antonyms:</strong> light/dark, fast/slow, love/hate</li>
+                    <li><strong>Homonyms:</strong> write/right, flower/flour, sea/see</li>
+                </ul>
+            </div>
+
+            <div class="exercise-box">
+                <h3>Practice Exercise</h3>
+                <div class="question" data-topic="synonyms">
+                    <p class="question-text">Which word is a SYNONYM for "happy"?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">Sad</button>
+                        <button class="option-btn" data-answer="true">Joyful</button>
+                        <button class="option-btn" data-answer="false">Angry</button>
+                        <button class="option-btn" data-answer="false">Tired</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="synonyms">
+                    <p class="question-text">Which word is an ANTONYM for "difficult"?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">Hard</button>
+                        <button class="option-btn" data-answer="false">Challenging</button>
+                        <button class="option-btn" data-answer="true">Easy</button>
+                        <button class="option-btn" data-answer="false">Complex</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="synonyms">
+                    <p class="question-text">Choose the correct HOMONYM: "I need to _____ a letter to my friend."</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="true">write</button>
+                        <button class="option-btn" data-answer="false">right</button>
+                        <button class="option-btn" data-answer="false">rite</button>
+                        <button class="option-btn" data-answer="false">wright</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fragments and Run-on Sentences Section -->
+        <section id="sentences" class="topic-section">
+            <h2>Fragments & Run-on Sentences</h2>
+            <div class="intro-box">
+                <p><strong>Fragment:</strong> An incomplete sentence missing a subject, verb, or complete thought.</p>
+                <p><strong>Run-on:</strong> Two or more independent clauses joined incorrectly without proper punctuation.</p>
+            </div>
+
+            <div class="examples-box">
+                <h3>Examples:</h3>
+                <ul>
+                    <li><strong>Fragment:</strong> "Because I was tired." (incomplete thought)</li>
+                    <li><strong>Correct:</strong> "I went to bed early because I was tired."</li>
+                    <li><strong>Run-on:</strong> "I love reading I read every day."</li>
+                    <li><strong>Correct:</strong> "I love reading. I read every day." or "I love reading, and I read every day."</li>
+                </ul>
+            </div>
+
+            <div class="exercise-box">
+                <h3>Practice Exercise</h3>
+                <div class="question" data-topic="sentences">
+                    <p class="question-text">Identify the sentence type: "Running through the park."</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="true">Fragment</button>
+                        <button class="option-btn" data-answer="false">Run-on</button>
+                        <button class="option-btn" data-answer="false">Complete sentence</button>
+                        <button class="option-btn" data-answer="false">Compound sentence</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="sentences">
+                    <p class="question-text">Identify: "She loves music she plays piano every day."</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">Fragment</button>
+                        <button class="option-btn" data-answer="true">Run-on</button>
+                        <button class="option-btn" data-answer="false">Complete sentence</button>
+                        <button class="option-btn" data-answer="false">Complex sentence</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="sentences">
+                    <p class="question-text">Which is a complete sentence?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">When the sun sets.</button>
+                        <button class="option-btn" data-answer="true">The sun sets in the west.</button>
+                        <button class="option-btn" data-answer="false">The sun sets it's beautiful.</button>
+                        <button class="option-btn" data-answer="false">After the sun sets.</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Word Formation Section -->
+        <section id="word-formation" class="topic-section">
+            <h2>Word Formation</h2>
+            <div class="intro-box">
+                <p>Understanding prefixes, suffixes, and root words helps you decode unfamiliar words and expand your vocabulary.</p>
+            </div>
+
+            <div class="examples-box">
+                <h3>Common Affixes:</h3>
+                <ul>
+                    <li><strong>Prefixes:</strong> un- (unhappy), re- (rewrite), pre- (preview), dis- (disagree)</li>
+                    <li><strong>Suffixes:</strong> -ful (beautiful), -less (hopeless), -tion (action), -ly (quickly)</li>
+                    <li><strong>Roots:</strong> port (carry), dict (say), scrib (write), vis (see)</li>
+                </ul>
+            </div>
+
+            <div class="exercise-box">
+                <h3>Practice Exercise</h3>
+                <div class="question" data-topic="word-formation">
+                    <p class="question-text">What does the prefix "un-" mean in "unhappy"?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">Very</button>
+                        <button class="option-btn" data-answer="true">Not</button>
+                        <button class="option-btn" data-answer="false">Again</button>
+                        <button class="option-btn" data-answer="false">Before</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="word-formation">
+                    <p class="question-text">What does "-less" mean in "careless"?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">Full of</button>
+                        <button class="option-btn" data-answer="true">Without</button>
+                        <button class="option-btn" data-answer="false">More</button>
+                        <button class="option-btn" data-answer="false">Having</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="word-formation">
+                    <p class="question-text">The root "port" means "carry". What does "transport" mean?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">To write across</button>
+                        <button class="option-btn" data-answer="true">To carry across</button>
+                        <button class="option-btn" data-answer="false">To see across</button>
+                        <button class="option-btn" data-answer="false">To speak across</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Words in Context Section -->
+        <section id="context" class="topic-section">
+            <h2>Words in Context</h2>
+            <div class="intro-box">
+                <p>Context clues help you determine the meaning of unfamiliar words by examining surrounding words and sentences.</p>
+            </div>
+
+            <div class="examples-box">
+                <h3>Types of Context Clues:</h3>
+                <ul>
+                    <li><strong>Definition:</strong> The word is defined in the sentence</li>
+                    <li><strong>Synonym:</strong> A similar word is used nearby</li>
+                    <li><strong>Antonym:</strong> An opposite word provides contrast</li>
+                    <li><strong>Example:</strong> Examples help clarify meaning</li>
+                </ul>
+            </div>
+
+            <div class="exercise-box">
+                <h3>Practice Exercise</h3>
+                <div class="question" data-topic="context">
+                    <p class="question-text">"The arid desert had no water for miles." What does "arid" mean?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">Wet</button>
+                        <button class="option-btn" data-answer="true">Dry</button>
+                        <button class="option-btn" data-answer="false">Cold</button>
+                        <button class="option-btn" data-answer="false">Green</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="context">
+                    <p class="question-text">"She was elated, overjoyed by the good news." What does "elated" mean?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">Sad</button>
+                        <button class="option-btn" data-answer="false">Angry</button>
+                        <button class="option-btn" data-answer="true">Very happy</button>
+                        <button class="option-btn" data-answer="false">Confused</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="context">
+                    <p class="question-text">"Unlike his gregarious brother, Tom was shy and quiet." What does "gregarious" mean?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">Quiet</button>
+                        <button class="option-btn" data-answer="true">Sociable</button>
+                        <button class="option-btn" data-answer="false">Angry</button>
+                        <button class="option-btn" data-answer="false">Lazy</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subject-Verb Agreement Section -->
+        <section id="agreement" class="topic-section">
+            <h2>Subject-Verb Agreement</h2>
+            <div class="intro-box">
+                <p>The verb must agree with its subject in number (singular or plural) and person.</p>
+            </div>
+
+            <div class="examples-box">
+                <h3>Rules & Examples:</h3>
+                <ul>
+                    <li><strong>Singular subject + singular verb:</strong> "The cat runs fast."</li>
+                    <li><strong>Plural subject + plural verb:</strong> "The cats run fast."</li>
+                    <li><strong>Compound subjects with "and":</strong> "Tom and Jerry are friends."</li>
+                    <li><strong>Indefinite pronouns:</strong> "Everyone is here." (singular)</li>
+                </ul>
+            </div>
+
+            <div class="exercise-box">
+                <h3>Practice Exercise</h3>
+                <div class="question" data-topic="agreement">
+                    <p class="question-text">Choose the correct verb: "The dog _____ in the yard."</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">run</button>
+                        <button class="option-btn" data-answer="true">runs</button>
+                        <button class="option-btn" data-answer="false">running</button>
+                        <button class="option-btn" data-answer="false">are running</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="agreement">
+                    <p class="question-text">Choose the correct verb: "The students _____ their homework."</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">does</button>
+                        <button class="option-btn" data-answer="true">do</button>
+                        <button class="option-btn" data-answer="false">is doing</button>
+                        <button class="option-btn" data-answer="false">was doing</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="agreement">
+                    <p class="question-text">Choose the correct verb: "Everyone _____ to the party."</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">are coming</button>
+                        <button class="option-btn" data-answer="true">is coming</button>
+                        <button class="option-btn" data-answer="false">were coming</button>
+                        <button class="option-btn" data-answer="false">come</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Verb Tenses Section -->
+        <section id="tenses" class="topic-section">
+            <h2>Verb Tenses</h2>
+            <div class="intro-box">
+                <p>Verb tenses show when an action occurs: past, present, or future.</p>
+            </div>
+
+            <div class="examples-box">
+                <h3>Common Tenses:</h3>
+                <ul>
+                    <li><strong>Simple Present:</strong> "I walk to school." (habitual action)</li>
+                    <li><strong>Simple Past:</strong> "I walked to school." (completed action)</li>
+                    <li><strong>Simple Future:</strong> "I will walk to school." (future action)</li>
+                    <li><strong>Present Continuous:</strong> "I am walking to school." (ongoing now)</li>
+                    <li><strong>Present Perfect:</strong> "I have walked to school." (past action with present relevance)</li>
+                </ul>
+            </div>
+
+            <div class="exercise-box">
+                <h3>Practice Exercise</h3>
+                <div class="question" data-topic="tenses">
+                    <p class="question-text">Identify the tense: "She is reading a book."</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">Simple Present</button>
+                        <button class="option-btn" data-answer="true">Present Continuous</button>
+                        <button class="option-btn" data-answer="false">Simple Past</button>
+                        <button class="option-btn" data-answer="false">Present Perfect</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="tenses">
+                    <p class="question-text">Choose the correct form: "Yesterday, I _____ to the store."</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">go</button>
+                        <button class="option-btn" data-answer="true">went</button>
+                        <button class="option-btn" data-answer="false">will go</button>
+                        <button class="option-btn" data-answer="false">am going</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="tenses">
+                    <p class="question-text">Choose the correct form: "By next year, I _____ graduated."</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">will</button>
+                        <button class="option-btn" data-answer="true">will have</button>
+                        <button class="option-btn" data-answer="false">have</button>
+                        <button class="option-btn" data-answer="false">had</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contextual Interpretation Section -->
+        <section id="interpretation" class="topic-section">
+            <h2>Contextual Interpretation</h2>
+            <div class="intro-box">
+                <p>Understanding the deeper meaning of text by analyzing context, tone, and implied meanings.</p>
+            </div>
+
+            <div class="examples-box">
+                <h3>Key Skills:</h3>
+                <ul>
+                    <li><strong>Inference:</strong> Drawing conclusions from evidence</li>
+                    <li><strong>Tone:</strong> Identifying the author's attitude</li>
+                    <li><strong>Theme:</strong> Understanding the main message</li>
+                    <li><strong>Purpose:</strong> Determining why the text was written</li>
+                </ul>
+            </div>
+
+            <div class="exercise-box">
+                <h3>Practice Exercise</h3>
+                <div class="question" data-topic="interpretation">
+                    <p class="question-text">Read: "The clouds darkened, and the wind picked up. Sarah grabbed her umbrella." What can you infer?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">It's sunny outside</button>
+                        <button class="option-btn" data-answer="true">It's about to rain</button>
+                        <button class="option-btn" data-answer="false">Sarah is going swimming</button>
+                        <button class="option-btn" data-answer="false">It's nighttime</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="interpretation">
+                    <p class="question-text">Read: "Despite the challenges, Maria smiled and continued working." What is the tone?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">Pessimistic</button>
+                        <button class="option-btn" data-answer="false">Angry</button>
+                        <button class="option-btn" data-answer="true">Determined</button>
+                        <button class="option-btn" data-answer="false">Confused</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="question" data-topic="interpretation">
+                    <p class="question-text">Read: "The old house creaked and groaned in the wind." What literary device is used?</p>
+                    <div class="options">
+                        <button class="option-btn" data-answer="false">Metaphor</button>
+                        <button class="option-btn" data-answer="true">Personification</button>
+                        <button class="option-btn" data-answer="false">Simile</button>
+                        <button class="option-btn" data-answer="false">Alliteration</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 English Language Learning Hub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
